@@ -18,7 +18,7 @@ Everything runs on your machine. There are no cloud APIs. The only machine learn
 
 ## Quick start
 
-Requires macOS or Linux, [uv](https://docs.astral.sh/uv/), Node 22.12+ (the web tests use Vitest 5), and about 4 GB of free disk space for the model.
+Requires macOS or Linux, [uv](https://docs.astral.sh/uv/), Node 24 (what CI runs; the web tests need at least 22.12), and about 4 GB of free disk space for the model.
 
 ```bash
 ./scripts/setup.sh        # Python deps, TripoSR + weights, web deps
