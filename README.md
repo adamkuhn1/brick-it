@@ -1,5 +1,7 @@
 # Brick it — photo to LEGO
 
+[![CI](https://github.com/adamkuhn1/brick-it/actions/workflows/ci.yml/badge.svg)](https://github.com/adamkuhn1/brick-it/actions/workflows/ci.yml)
+
 Take a photo of an object and get:
 
 1. a LEGO version of it built only from real, purchasable bricks,
